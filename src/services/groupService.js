@@ -1,6 +1,7 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/groups";
+const API_URL =
+"https://smart-expense-splitter-server.onrender.com/api/groups";
 
 export const createGroup = async (
   groupData,

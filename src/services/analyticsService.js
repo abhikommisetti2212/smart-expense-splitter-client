@@ -1,7 +1,7 @@
 import axios from "axios";
 
-const API =
-  "http://localhost:5000/api/analytics";
+const API_URL =
+"https://smart-expense-splitter-server.onrender.com/api/analytics";
 
 export const getAnalytics =
   async (token) => {
